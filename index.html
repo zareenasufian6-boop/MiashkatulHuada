@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MISHKAT-UL-Huda Academy - For Girls Only</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', Arial, sans-serif;}
+body{background:#f8f5ff;color:#333;line-height:1.8;}
+
+/* DARK PURPLE + GOLDEN THEME */
+:root{
+  --purple-dark:#4B0082;
+  --purple-light:#6A0DAD;
+  --golden:#FFD700;
+  --white:#ffffff;
+}
+
+/* Navbar */
+nav{background:var(--purple-dark);padding:15px 20px;position:sticky;top:0;z-index:1000;box-shadow:0 3px 15px rgba(75,0,130,0.4);}
+nav ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;}
+nav ul li{margin:0 20px;}
+nav ul li a{color:var(--white);text-decoration:none;font-weight:bold;font-size:17px;transition:0.3s;}
+nav ul li a:hover{color:var(--golden);}
+
+/* Banner */
+.banner{position:relative;text-align:center;color:white;}
+.banner img{width:100%;height:500px;object-fit:cover;filter:brightness(45%) hue-rotate(270deg);}
+.banner-text{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:90%;}
+.banner-text h1{
+  font-size:60px;
+  background:linear-gradient(45deg, var(--golden), #FFEC8B, var(--golden));
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  font-weight:900;
+  text-shadow:3px 3px 12px rgba(0,0,0,0.8);
+  margin-bottom:15px;
+}
+.banner-text p{font-size:22px;color:#fff;text-shadow:2px 2px 8px #000;margin:8px;}
+.features{margin-top:20px;font-weight:bold;color:var(--golden);font-size:19px;text-shadow:1px 1px 5px #000;}
+
+/* Sections */
+section{padding:70px 20px;max-width:1150px;margin:auto;}
+section h2{text-align:center;font-size:38px;color:var(--purple-dark);margin-bottom:40px;position:relative;}
+section h2:after{content:'';width:90px;height:4px;background:var(--golden);display:block;margin:15px auto 0;border-radius:2px;}
+
+.container{background:var(--white);border-radius:15px;padding:40px;box-shadow:0 8px 25px rgba(75,0,130,0.1);margin-bottom:30px;border:2px solid #E6E0FF;}
+
+/* Grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;margin-top:30px;}
+.card{background:var(--white);padding:30px;border-radius:15px;box-shadow:0 5px 20px rgba(75,0,130,0.1);border-top:5px solid var(--golden);transition:0.3s;}
+.card:hover{transform:translateY(-8px);border-top-color:var(--purple-light);}
+.card h3{color:var(--purple-dark);margin-bottom:15px;font-size:22px;}
+.badge{display:inline-block;background:var(--golden);color:var(--purple-dark);padding:5px 12px;border-radius:20px;font-size:13px;font-weight:bold;margin-bottom:10px;}
+
+/* FORM STYLING */
+.form-box{background:var(--white);border-radius:15px;padding:40px;box-shadow:0 8px 25px rgba(75,0,130,0.1);border:2px solid #E6E0FF;}
+.form-group{margin-bottom:20px;}
+.form-group label{display:block;margin-bottom:8px;font-weight:bold;color:var(--purple-dark);font-size:16px;}
+.form-group input, .form-group select, .form-group textarea{
+  width:100%;padding:14px 15px;border:2px solid #E6E0FF;border-radius:10px;font-size:16px;transition:0.3s;background:#f8f5ff;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus{
+  border-color:var(--purple-light);outline:none;box-shadow:0 0 10px rgba(106,13,173,0.2);
+}
+.btn{
+  background:var(--purple-dark);color:var(--white);padding:15px 30px;border:none;border-radius:10px;font-size:18px;font-weight:bold;cursor:pointer;width:100%;transition:0.3s;border:2px solid var(--golden);
+}
+.btn:hover{background:var(--golden);color:var(--purple-dark);}
+
+/* Contact */
+.contact{background:var(--purple-dark);color:var(--white);border-radius:15px;padding:50px;text-align:center;border:2px solid var(--golden);}
+.contact a{color:var(--golden);text-decoration:none;font-weight:bold;font-size:18px;}
+.contact a:hover{text-decoration:underline;}
+
+/* Footer */
+footer{background:#2c003e;color:var(--white);text-align:center;padding:25px;margin-top:40px;border-top:4px solid var(--golden);}
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#form">Admission</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="banner" id="home">
+  <img src="pic3.jpeg" alt="MISHKAT Academy Banner">
+  <div class="banner-text">
+    <h1>MISHKAT-UL-Huda Academy</h1>
+    <p>Quality Islamic Education for Girls from the comfort of your home.</p>
+    <p class="features">Live Online Classes | Only Female Teachers | Regular Tests | Certificates</p>
+  </div>
+</div>
+
+<section id="about">
+  <h2>About Us</h2>
+  <div class="container">
+    <p><b>MISHKAT-UL-Huda Academy</b> is a dedicated online Islamic academy for <b>girls and women only</b>. Our mission is to provide authentic, high-quality Islamic education to female students of all ages through live online classes.</p>
+    <br>
+    <p>We teach Quran with Tajweed, Hifz, Arabic Grammar, and other Islamic sciences in an easy and organized way. <b>All our teachers are qualified female scholars</b> who provide a comfortable and Islamic learning environment for our students.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Why Choose Us?</h2>
+  <div class="container">
+    <div class="grid">
+      <div class="card"><span class="badge">For Girls Only</span><h3>Safe Learning Environment</h3><p>100% Female students and Female teachers only.</p></div>
+      <div class="card"><span class="badge">Qualified</span><h3>Female Scholars</h3><p>Experienced and dedicated female teachers.</p></div>
+      <div class="card"><span class="badge">Live</span><h3>Interactive Classes</h3><p>Direct interaction with teachers in live sessions.</p></div>
+      <div class="card"><span class="badge">Flexible</span><h3>Flexible Timings</h3><p>Choose class time according to your schedule.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <h2>Our Courses</h2>
+  <div class="container">
+    <div class="grid">
+      <div class="card"><h3>Quran Courses</h3><p>Nazra Quran<br>Hifz-e-Quran<br>Tajweed Course</p></div>
+      <div class="card"><h3>Islamic Studies</h3><p>Jamia Tul Madina Tuition<br>Chal Hadees Course<br>Taharat Course</p></div>
+      <div class="card"><h3>Arabic Grammar</h3><p>Sarf Course<br>Nahw Course</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="form">
+  <h2>Online Admission Form - For Girls Only</h2>
+  <div class="form-box">
+    <form id="admissionForm">
+      <div class="form-group">
+        <label>Student Full Name *</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+      </div>
+      
+      <div class="form-group">
+        <label>Father's Name *</label>
+        <input type="text" id="father" placeholder="Enter father's name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Age *</label>
+        <input type="number" id="age" placeholder="Enter your age" required>
+      </div>
+
+      <div class="form-group">
+        <label>WhatsApp Number *</label>
+        <input type="tel" id="whatsapp" placeholder="03XX-XXXXXXX" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="your@email.com">
+      </div>
+
+      <div class="form-group">
+        <label>Select Course *</label>
+        <select id="course" required>
+          <option value="">Choose a Course</option>
+          <option>Nazra Quran</option>
+          <option>Hifz-e-Quran</option>
+          <option>Tajweed Course</option>
+          <option>Jamia Tul Madina Tuition</option>
+          <option>Chal Hadees Course</option>
+          <option>Sarf Course</option>
+          <option>Nahw Course</option>
+          <option>Taharat Course</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Address</label>
+        <textarea id="address" rows="3" placeholder="Enter your full address"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Preferred Class Time</label>
+        <select id="time">
+          <option>Morning</option>
+          <option>Afternoon</option>
+          <option>Evening</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Submit Admission Form</button>
+    </form>
+  </div>
+  <p style="text-align:center;margin-top:15px;color:var(--purple-dark);font-weight:bold;">* This academy is for female students only. We will contact you on WhatsApp within 24 hours.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <div class="contact">
+    <p><b>WhatsApp:</b> <a href="https://wa.me/923131002655">03131002655</a></p>
+    <p><b>Facebook:</b> <a href="https://www.facebook.com/share/p/1DH1bXSRgq/" target="_blank">Our Facebook Page</a></p>
+    <p><b>Instagram:</b> <a href="https://www.instagram.com/p/DYzbt9piHHj/?igsh=MWxjdXBhOXV3ampwcA==" target="_blank">Our Instagram</a></p>
+  </div>
+</section>
+
+<footer>
+  <p><b>MISHKAT-UL-Huda Academy</b></p>
+  <p>Providing Quality Online Islamic Education for Girls Only.</p>
+  <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById('admissionForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  
+  var name = document.getElementById('name').value;
+  var father = document.getElementById('father').value;
+  var age = document.getElementById('age').value;
+  var whatsapp = document.getElementById('whatsapp').value;
+  var email = document.getElementById('email').value;
+  var course = document.getElementById('course').value;
+  var address = document.getElementById('address').value;
+  var time = document.getElementById('time').value;
+  
+  var message = "📝 *New Admission Form - MISHKAT Academy*%0A%0A" +
+                "*Name:* " + name + "%0A" +
+                "*Father Name:* " + father + "%0A" +
+                "*Age:* " + age + "%0A" +
+                "*Student WhatsApp:* " + whatsapp + "%0A" +
+                "*Email:* " + email + "%0A" +
+                "*Course:* " + course + "%0A" +
+                "*Address:* " + address + "%0A" +
+                "*Preferred Time:* " + time;
+  
+  var whatsappURL = "https://wa.me/923131002655?text=" + message;
+  window.open(whatsappURL, '_blank');
+  
+  alert("Your form is ready to send on WhatsApp. Please click Send in WhatsApp.");
+});
+</script>
+
+</body>
+</html>
